@@ -38,11 +38,12 @@
 
 | Proyecto | Descripción | Stack |
 |---|---|---|
+| 🔐 [Laboratorio VII – APIs REST](https://github.com/Adolfogg06/LaboratorioVII) | 3 APIs REST con arquitectura por capas, validaciones, protección con API Key y pruebas unitarias | Java 21 · Spring Boot · JUnit · Mockito |
+| 🛒 [Laboratorio V – API de productos](https://github.com/Adolfogg06/LaboratorioV) | API REST de productos y pedidos, con colección de Postman | Java · Spring Boot |
 | 🏢 [Gestión de Condominio](https://github.com/Adolfogg06/Gestion_Condominio_Group5) | Sistema de escritorio para administrar un condominio, hecho en equipo con Scrum | Java · Swing · PostgreSQL |
-| 🔌 [Laboratorio V – APIs](https://github.com/Adolfogg06/LaboratorioV) | Creación y consumo de APIs | Java |
-| 📱 [Proyecto UT](https://github.com/Adolfogg06/Proyecto_UT) | Prototipo de app móvil | Dart · Flutter |
-| 🎨 [Prueba FlatLaf](https://github.com/Adolfogg06/PruebaFlatLaf) | Interfaces modernas en Java Swing con FlatLaf | Java |
-| 🐍 [Python Learning](https://github.com/Adolfogg06/python-learning) | Ejercicios y práctica de Python | Python |
+| 📱 [Última Tanda](https://github.com/Adolfogg06/Proyecto_UT) | Prototipo de app móvil para vender comida sobrante | Flutter · Dart · Firebase |
+| ☕ [Laboratorio 3 – 75 ejercicios](https://github.com/Adolfogg06/Laboratorio3-adolfo) | Ejercicios de Java en 3 niveles: excepciones, POO básica y avanzada | Java |
+| 🐍 [Python Learning](https://github.com/Adolfogg06/python-learning) | Práctica de Python con buenas prácticas de estilo (Ruff) | Python |
 
 ---
 
