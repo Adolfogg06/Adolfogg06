@@ -44,12 +44,3 @@
 | 📱 [Última Tanda](https://github.com/Adolfogg06/Proyecto_UT) | Prototipo de app móvil para vender comida sobrante | Flutter · Dart · Firebase |
 | ☕ [Laboratorio 3 – 75 ejercicios](https://github.com/Adolfogg06/Laboratorio3-adolfo) | Ejercicios de Java en 3 niveles: excepciones, POO básica y avanzada | Java |
 | 🐍 [Python Learning](https://github.com/Adolfogg06/python-learning) | Práctica de Python con buenas prácticas de estilo (Ruff) | Python |
-
----
-
-### 📊 Estadísticas
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Adolfogg06&show_icons=true&theme=tokyonight&hide_border=true&locale=es" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Adolfogg06&layout=compact&theme=tokyonight&hide_border=true&locale=es" />
-</p>
